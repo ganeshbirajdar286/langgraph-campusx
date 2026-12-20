@@ -71,9 +71,15 @@ consider two value
 1) lower thresod
 2) high thresod
 
-1) for coreec phase 
+1) for correct phase 
  one of the atleast 1 doc should be > then upper thresod
 ![alt text](images/image-9.png)
   this eg :- d1  has 0.8 which is greater then upper thresod . but for generation is use the doc how value are > lower thresod. in this doc 1 and 2 will be use 
 
+2) for incorrect phase
+ if all of the doc source <  lower threasod 
+
+3) for ambiguous phase
+  all the doc score should be betweeen upper and lower thresod 
+ 
 
